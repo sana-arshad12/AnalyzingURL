@@ -159,7 +159,9 @@ This will:
 ```bash
 python app.py
 ```
-Then open: **http://127.0.0.1:5000**
+Then open: **http://127.0.0pip install -r requirements.txt
+python train_model.py
+python app.py.1:5000**
 
 ---
 
@@ -278,9 +280,9 @@ SVM                 100%      100%       100%    100%
 
 ---
 
-## 🔌 API Reference
 
-### Web API Endpoints
+
+
 
 #### Single URL Prediction
 ```http
